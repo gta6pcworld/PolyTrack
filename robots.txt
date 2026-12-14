@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gta6pcworld.github.io/PolyTrack/sitemap.xml
